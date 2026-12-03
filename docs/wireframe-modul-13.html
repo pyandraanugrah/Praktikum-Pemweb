@@ -1,0 +1,54 @@
+
+<!DOCTYPE html>
+<html lang="id">
+<head>
+    <meta charset="UTF-8">
+    <title>Wireframe Katalog Buku</title>
+</head>
+<body>
+    <h1>Katalog Buku Laboratorium</h1>
+
+    <p>Pengguna: Pembaca</p>
+    <p><a href="#">Logout</a></p>
+
+    <form>
+        <label for="cari">Cari Judul:</label>
+        <input
+            type="text"
+            id="cari"
+            name="cari"
+            value="Laravel"
+        >
+
+        <label for="kategori">Kategori:</label>
+        <select id="kategori" name="kategori_id">
+            <option value="">Semua Kategori</option>
+            <option value="1">Pemrograman</option>
+        </select>
+
+        <button type="submit">Terapkan</button>
+    </form>
+
+    <h2>Hasil Pencarian</h2>
+
+    <table border="1">
+        <thead>
+            <tr>
+                <th>Kode</th>
+                <th>Judul Buku</th>
+                <th>Kategori</th>
+            </tr>
+        </thead>
+        <tbody>
+            <tr>
+                <td>BK002</td>
+                <td>Belajar Laravel</td>
+                <td>Pemrograman</td>
+            </tr>
+        </tbody>
+    </table>
+
+    <p>Menampilkan 1 buku.</p>
+</body>
+</html>
+ 
